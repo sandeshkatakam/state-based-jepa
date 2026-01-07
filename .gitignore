@@ -1,0 +1,14 @@
+# Ignore Python caches
+__pycache__/
+
+# Model/checkpoint directories
+checkpoints/
+
+# Documentation output
+readme_docs/
+
+# Weights & experiment runs
+wandb/
+
+# Log files/directories
+logs/
